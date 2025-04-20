@@ -25,13 +25,15 @@ public class SpendingController {
 
     @GetMapping("")
     public ResponseEntity<Object> index(
-            @RequestParam(name = "range", required = false) Integer range,
-            @RequestParam(name = "frame", required = false) String frame
+            @RequestParam(name = "range") Integer range,
+            @RequestParam(name = "frame") String frame,
+            @RequestParam(name = "currency", required = false) String currency
     ) {
-        range = range == null ? 6 : range;
+        range = range == null ? 1 : range;
         frame = frame == null ? DateRange.DAILY : frame;
+        currency = currency == null ? "CAD" : currency;
 
-        List<Map<String, Object>> formattedSpendingData = this.spendingService.getSpendingData(range, frame);
+        List<Map<String, Object>> formattedSpendingData = this.spendingService.getSpendingData(range, frame, currency);
         Map<String, Object> data = new HashMap<>();
         data.put("spendings", formattedSpendingData);
 
