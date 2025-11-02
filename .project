@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>adding-flexibility-to-a-graph-of-spending-over-time-senior-76a3b666d050473ca6fedc5f96e466ae</name>
+	<comment>Project adding-flexibility-to-a-graph-of-spending-over-time-senior-76a3b666d050473ca6fedc5f96e466ae created by Buildship.</comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.buildship.core.gradleprojectbuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.buildship.core.gradleprojectnature</nature>
+	</natures>
+</projectDescription>
